@@ -1,0 +1,39 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="Dev_1o_Ano"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-13 03:41:33 "/>
+        <attribute name="created" value="RGV2XzFvX0FubztETlMxMTgxMjYwODUyOzIwMjYtMDQtMTM7IjAzOjMwOjAxICI7Mjg0Ng=="/>
+        <attribute name="edited" value="RGV2XzFvX0FubztETlMxMTgxMjYwODUyOzIwMjYtMDQtMTM7IjAzOjQxOjMzICI7MTsyOTYx"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="nota1, nota2, nota3, notaFinal" type="Real" array="False" size=""/>
+            <output expression="&quot;Informe a primeira nota: &quot;" newline="True"/>
+            <input variable="nota1"/>
+            <output expression="&quot;Informe a segunda nota: &quot;" newline="True"/>
+            <input variable="nota2"/>
+            <output expression="&quot;Informe a terceira nota: &quot;" newline="True"/>
+            <input variable="nota3"/>
+            <assign variable="notaFinal" expression="(nota1 + nota2 + nota3) / 3"/>
+            <if expression="notaFinal&gt;=7">
+                <then>
+                    <output expression="&quot;Voc&#234; foi aprovado, sua nota final foi: &quot; &amp; notaFinal" newline="True"/>
+                </then>
+                <else>
+                    <if expression="notaFinal &lt;=4">
+                        <then>
+                            <output expression="&quot;O aluno est&#225; de recupera&#231;&#227;o, sua m&#233;dia final foi: &quot; &amp; notaFinal" newline="True"/>
+                        </then>
+                        <else>
+                            <output expression="&quot;Voc&#234; est&#225; reprovado, sua m&#233;dia final foi: &quot; &amp; notaFinal" newline="True"/>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

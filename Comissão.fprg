@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="Dev_1o_Ano"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-13 02:16:38 "/>
+        <attribute name="created" value="RGV2XzFvX0FubztETlMxMTgxMjYwODUyOzIwMjYtMDQtMTM7IjAxOjUzOjM0ICI7Mjg1NQ=="/>
+        <attribute name="edited" value="RGV2XzFvX0FubztETlMxMTgxMjYwODUyOzIwMjYtMDQtMTM7IjAyOjE2OjM4ICI7MTsyOTY3"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="comissao, valorProduto, percentuaL" type="Real" array="False" size=""/>
+            <output expression="&quot;Adicione o valor do produto: R$&quot;" newline="True"/>
+            <input variable="valorProduto"/>
+            <output expression="&quot;Adicione o percentual de comiss&#227;o: % &quot;" newline="True"/>
+            <input variable="percentuaL"/>
+            <assign variable="comissao" expression="valorProduto * percentuaL / 100"/>
+            <output expression="&quot;Valor da comiss&#227;o: &quot; &amp; comissao" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

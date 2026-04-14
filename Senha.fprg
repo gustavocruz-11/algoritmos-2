@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="Dev_1o_Ano"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-13 03:19:36 "/>
+        <attribute name="created" value="RGV2XzFvX0FubztETlMxMTgxMjYwODUyOzIwMjYtMDQtMTM7IjAzOjExOjM2ICI7Mjg1Mw=="/>
+        <attribute name="edited" value="RGV2XzFvX0FubztETlMxMTgxMjYwODUyOzIwMjYtMDQtMTM7IjAzOjE5OjM2ICI7MTsyOTY5"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="senha" type="String" array="False" size=""/>
+            <output expression="&quot;Insira a senha: &quot;" newline="True"/>
+            <input variable="senha"/>
+            <if expression="senha = &quot;acb23&quot;">
+                <then>
+                    <output expression="&quot;A senha est&#225; correta&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;senha incorreta&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

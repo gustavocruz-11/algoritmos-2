@@ -1,0 +1,46 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="Dev_1o_Ano"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-14 08:21:38 "/>
+        <attribute name="created" value="RGV2XzFvX0FubztETlMxMTgxMjYwODUyOzIwMjYtMDQtMTM7IjAzOjMwOjAxICI7Mjg0Ng=="/>
+        <attribute name="edited" value="RGV2XzFvX0FubztETlMxMTgxMjYwODUyOzIwMjYtMDQtMTQ7IjA4OjIxOjM4ICI7MzsyOTcy"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="idade" type="Real" array="False" size=""/>
+            <output expression="&quot;Coloque sua idade: &quot;" newline="True"/>
+            <input variable="idade"/>
+            <if expression="idade &lt;= 17">
+                <then>
+                    <if expression="idade &lt;= 15">
+                        <then>
+                            <output expression="&quot;N&#227;o pode votar&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <output expression="&quot;Voto opcional&quot;" newline="True"/>
+                        </else>
+                    </if>
+                </then>
+                <else>
+                    <if expression="idade &lt;= 70">
+                        <then>
+                            <output expression="&quot;Voto obrigat&#243;rio&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <if expression="idade &gt; 70">
+                                <then>
+                                    <output expression="&quot;Voto opcional&quot;" newline="True"/>
+                                </then>
+                                <else/>
+                            </if>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
